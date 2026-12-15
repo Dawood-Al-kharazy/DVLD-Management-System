@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/DVLD.BLL/DVLD.BLL.csproj" Id="80710be1-91a3-49f4-a44c-e7904488b1bd" />
+  <Project Path="src/DVLD.DAL/DVLD.DAL.csproj" Id="3244bf51-41e6-4a79-89eb-1946ce13308b" />
+  <Project Path="src/DVLD.UI/DVLD.UI.csproj" Id="0bc79851-9f67-476e-93b3-bb95749eb570" />
+</Solution>
